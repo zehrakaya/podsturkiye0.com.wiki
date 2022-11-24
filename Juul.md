@@ -1,0 +1,6 @@
+Welcome to the podsturkiye0.com wiki!
+Juul2 ve Juul pods fiyatları, iqos, [Juul](https://podsturkiye0.com/) başlangıç seti,Juul starter kit, Juul Türkiye satış noktası, kartuş likit ürünlerini damak tadınıza en uygun orijinal ürünleri aynı gün kurye teslimi alabilirsiniz Juul Türkiye, Juul'un Türkiye'deki resmi distribütörü! Juul artık Türkiye'de. Juul, dünyanın en popüler e-sigara ve pod sistemidir. Juul ile tütün, duman ve kül olmadan en sevdiğiniz lezzetlerin tadını çıkarabilirsiniz. Juul, geleneksel sigaralara yeni bir alternatiftir ve sigarayı bırakmak isteyen tiryakiler ve ayrıca kendi sigaralarını içemeyen insanlar için mükemmeldir.
+
+Juul kapsülleri, nikotin tuzları içeren ve farklı aromalarda gelen önceden doldurulmuş kartuşlardır. Kapsüller dört farklı güçte gelir: %0, %3, %6 ve %12. Juul kapsülü kullanırken yanma ürünleri açığa çıkmaz, bu da geleneksel sigaralarla ilişkili hoş olmayan koku veya tatlara sahip olmayacağınız anlamına gelir.
+
+Juul podları, orijinal cihaz (sadece bir renkle birlikte gelir), Vea (iki renkle birlikte gelir) veya Charge Kit (üç renkle birlikte gelir) dahil olmak üzere herhangi bir Juul cihazıyla kullanılabilir. Juul likit, kullanıcıların cihazlarını Bluetooth bağlantısı aracılığıyla uzaktan kontrol etmelerini sağlayan bir uygulamadır.
