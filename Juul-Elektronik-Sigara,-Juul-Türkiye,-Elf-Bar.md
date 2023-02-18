@@ -1,0 +1,9 @@
+# Juul Elektronik Sigara, Juul Türkiye, Elf Bar 
+
+Bu Juul Pod Türkiye'nin bir inceleme yazısı yazdım.  [Juul Elektronik Sigara, Juul Türkiye, Elf Bar](https://podsturkiye0.com/) yeni nesil bir elektronik sigaradır, yani nikotin içeren bir sıvıyı elektronik olarak ısıtıp buharlaştırarak bir buhar oluşturan bir cihazdır. Bu buhar akciğerlere solunabilir, bu da aslında hiçbir şeyi yakmadan sigara içiyormuş gibi hissetmenizi sağlar. Ayrıca, parmaklarınızı veya dudaklarınızı yakma konusunda endişelenmenize gerek olmadığı anlamına gelir!
+
+Juul Pod Türkiye küçük, hafif ve kullanışlıdır. Cebinizde veya çantanızda, orada olduğunu hiç fark etmeden taşıyabilirsiniz ve geleneksel sigaralar gibi ceplerinizde ağırlık yapmaz! İki podla birlikte gelir, böylece diğeri bittiğinde her zaman birini kullanmaya hazır olursunuz ve kapsüllerin her biri yaklaşık 200 nefes sürer (bu yaklaşık 1 paket sigaraya eşdeğerdir). Pil de yaklaşık 200 nefes (yaklaşık 4 saat) dayanır, bu nedenle günde iki paket içen hevesli bir sigara içicisi olsanız bile, bu cihaz şarjlar arasında birkaç gün dayanmalıdır.  Özel bir Juul pod kullanıcısı olarak, Juul'un hizmetlerini Türkiye'ye genişlettiğini öğrendiğimde heyecanlandım. Ülke hükümeti, insanların vape ürünlerine erişimini kolaylaştırmak için hamleler yapıyor ve Juul'un buradaki varlığı, ülkenin sigarayı bırakmak isteyen tiryakileri için büyük bir nimet olacak.
+
+Juul podları şu anda iki aromada mevcuttur: misket limonu ve nane. Kapsüller iki nikotin gücünde mevcuttur: %6 ve %1. İhtiyaçlarınıza bağlı olarak bunları beşli veya onlu paketler halinde satın alabilirsiniz. Ayrıca kapsülleri kullanmak için bir e-sigara başlangıç kitine ihtiyacınız olacaktır; bunlar kapsüllerden ayrı olarak satılmaktadır.
+
+Bu, geleneksel sigara içmeye bir alternatif arayan insanlar için harika bir seçenektir çünkü tütün ürünleriyle birlikte gelen tüm zararlı kimyasalları istemezler, ancak yine de bir nefes çekerken ellerinde bir şey tutma hissini severler.
